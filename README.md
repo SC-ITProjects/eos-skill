@@ -10,7 +10,9 @@ Drop `eos.md` into your `~/.claude/commands/` directory:
 curl -o ~/.claude/commands/eos.md https://raw.githubusercontent.com/SC-ITProjects/eos-skill/main/eos.md
 ```
 
-Then run `/eos` at the end of a session.
+Then run `/eos` at the end of a session — that always works.
+
+Claude Code can also fire a skill from plain language, not just the literal `/command`, if it recognizes your wording matches the skill's description. This one's description lists trigger phrases like "close dance", "wrap up the session", and "end of session", so saying one of those *may* run it too — but that's Claude reading intent, not a guaranteed keyboard shortcut. Typing `/eos` is the reliable way.
 
 ## Notes
 

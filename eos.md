@@ -1,5 +1,5 @@
 ---
-description: End-of-session close-out — consolidate memory, push detail down to sub-files, update handoff, commit
+description: End-of-session close-out — consolidate memory, push detail down to sub-files, update handoff, commit. Triggers on "close dance", "close out the session", "wrap up the session", "end of session".
 ---
 
 Run the end-of-session close-out. Be concise and context-frugal: this usually runs when context is already low, so do the highest-value trimming first and don't over-explore.
