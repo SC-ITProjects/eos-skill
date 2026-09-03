@@ -18,4 +18,5 @@ Claude Code can also fire a skill from plain language, not just the literal `/co
 
 - Step 1 (memory hygiene) works out of the box if you're using Claude Code's auto-memory (`MEMORY.md` index + per-topic files).
 - Step 3 (handoff) references `STATUS.md` / `INTENT.md` / `NEXT.md` files in a shared workspace — that's an optional multi-machine convention. Delete or adapt that step if you don't use one.
-- Step 4 commits doc/memory changes with git. Skip or adapt if your setup differs.
+- Step 4 (checkpoint sweep) looks for stale `.continue-here.md` handoff files under `~` and flags, never deletes, any older than three days.
+- Step 5 commits doc/memory changes with git. Skip or adapt if your setup differs.
